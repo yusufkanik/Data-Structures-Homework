@@ -18,4 +18,4 @@ This repository contains my Data Structures coursework and programming assignmen
 - STL
 
 ## Notes
-These assignments were completed as part of my university Data Structures course.
+These assignments were completed as part of Sabancı University Data Structures course.
